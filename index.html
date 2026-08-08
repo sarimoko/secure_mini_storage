@@ -25,7 +25,7 @@
         header {
             background-color: var(--primary);
             color: var(--white);
-            padding: 1rem 2rem;
+            padding: 0.75rem 2rem;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -40,11 +40,24 @@
             align-items: center;
         }
 
-        .logo {
-            font-size: 1.5rem;
+        .logo-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .logo-brand img {
+            height: 45px;
+            width: auto;
+            border-radius: 50%;
+            background: var(--white);
+        }
+
+        .logo-text {
+            font-size: 1.3rem;
             font-weight: bold;
             color: var(--white);
-            text-decoration: none;
         }
 
         .nav-links a {
@@ -55,11 +68,18 @@
         }
 
         .hero {
-            background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), url('placeholder-facility.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(30, 58, 138, 0.88), rgba(30, 58, 138, 0.88)), url('placeholder-facility.jpg') center/cover no-repeat;
             background-color: var(--primary);
             color: var(--white);
             padding: 4rem 1rem;
             text-align: center;
+        }
+
+        .hero-logo {
+            width: 160px;
+            height: 160px;
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
         }
 
         .hero h1 {
@@ -163,7 +183,10 @@
 
     <header>
         <div class="nav-container">
-            <a href="#" class="logo">Security Mini Storage</a>
+            <a href="#" class="logo-brand">
+                <img src="security-logo.png" alt="Security Mini Storage Logo">
+                <span class="logo-text">Security Mini Storage</span>
+            </a>
             <nav class="nav-links">
                 <a href="#units">Units & Storage</a>
                 <a href="#features">Features</a>
@@ -173,6 +196,9 @@
     </header>
 
     <section class="hero">
+        <!-- Hero Crest Logo -->
+        <img src="security-logo.png" alt="Security Mini Storage Emblem" class="hero-logo">
+        
         <h1>Secure & Convenient Storage in Yuba City</h1>
         <p>Drive-up storage units & open vehicle parking with wide roll-up door access.</p>
         <a href="tel:15306745707" class="btn">Call Us: (530) 674-5707</a>
