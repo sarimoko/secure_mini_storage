@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142536">
+  <meta name="description" content="Security Mini Storage in Yuba City, CA. Storage units and parking. Call or visit us at 1687 Poole Blvd.">
+  <title>Security Mini Storage | Yuba City, CA</title>
+  <style>
+    :root {
+      --navy:#142536;
+      --navy-light:#20384b;
+      --gold:#e9b45e;
+      --paper:#f7f6f1;
+      --ink:#192b39;
+      --muted:#647381;
+      --line:#e5e2da;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; background:var(--paper); color:var(--ink);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    a { color:inherit; text-decoration:none; }
+    .topline { height:5px; background:var(--gold); }
+    .wrap { width:min(1040px,calc(100% - 40px)); margin:0 auto; }
+    header { background:var(--navy); color:white; }
+    .header-inner {
+      min-height:104px; display:flex; align-items:center; justify-content:space-between; gap:24px;
+    }
+    .brand { display:flex; align-items:center; gap:13px; }
+    .mark {
+      width:46px; height:46px; display:grid; place-items:center; flex:none;
+      color:var(--gold); border:1px solid rgba(233,180,94,.55); border-radius:13px;
+    }
+    .brand-name { font-size:13px; font-weight:850; letter-spacing:.13em; }
+    .brand-sub { display:block; margin-top:5px; color:#aebbc6; font-size:10px; letter-spacing:.19em; }
+    .call-top {
+      display:inline-flex; align-items:center; justify-content:center; gap:9px;
+      padding:12px 17px; border-radius:999px; background:var(--gold);
+      color:var(--navy); font-size:14px; font-weight:850; white-space:nowrap;
+    }
+    main { padding:66px 0 72px; }
+    .intro { max-width:720px; margin:0 auto 34px; text-align:center; }
+    h1 { margin:0 0 13px; color:var(--navy); font-size:clamp(34px,5vw,49px); line-height:1.08; letter-spacing:-.045em; }
+    .intro p { margin:0; color:var(--muted); font-size:17px; line-height:1.65; }
+    .services { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .service {
+      display:inline-flex; align-items:center; gap:8px; padding:9px 14px;
+      border:1px solid var(--line); border-radius:999px; background:#fffefa;
+      font-size:13px; font-weight:750;
+    }
+    .service svg { color:#a8752c; }
+    .location-card {
+      display:grid; grid-template-columns:.8fr 1.2fr; overflow:hidden;
+      background:white; border:1px solid var(--line); border-radius:20px;
+      box-shadow:0 16px 45px rgba(20,37,54,.07);
+    }
+    .details { padding:34px; display:flex; flex-direction:column; justify-content:center; }
+    .eyebrow { color:#9a6a2b; font-size:10px; font-weight:850; letter-spacing:.18em; text-transform:uppercase; }
+    h2 { margin:11px 0 20px; color:var(--navy); font-size:25px; letter-spacing:-.03em; }
+    .detail-row { display:flex; align-items:flex-start; gap:12px; margin:0 0 20px; }
+    .detail-icon {
+      width:35px; height:35px; flex:none; display:grid; place-items:center;
+      border-radius:10px; color:#986725; background:#fbf1df;
+    }
+    .detail-label { color:var(--muted); font-size:11px; font-weight:750; text-transform:uppercase; letter-spacing:.08em; }
+    .detail-value { margin-top:4px; color:var(--ink); font-size:15px; line-height:1.5; font-weight:700; }
+    .detail-value a:hover { color:#9a6a2b; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:3px; }
+    .button {
+      min-height:45px; display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:0 16px; border-radius:999px; font-size:13px; font-weight:850;
+    }
+    .primary { color:var(--navy); background:var(--gold); }
+    .outline { color:var(--navy); border:1px solid #d8d4ca; background:white; }
+    .map { min-height:390px; background:#e8e8e4; }
+    .map iframe { display:block; width:100%; height:100%; min-height:390px; border:0; }
+    footer { padding:22px 0; background:var(--navy); color:#aebbc6; font-size:11px; }
+    .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    footer strong { color:white; letter-spacing:.12em; }
+    @media(max-width:720px) {
+      main { padding:48px 0 54px; }
+      .location-card { grid-template-columns:1fr; }
+      .details { padding:27px 24px; }
+      .map, .map iframe { min-height:320px; }
+    }
+    @media(max-width:480px) {
+      .wrap { width:calc(100% - 30px); }
+      .header-inner { min-height:82px; }
+      .mark { width:39px; height:39px; }
+      .brand-name { font-size:11px; }
+      .brand-sub { font-size:9px; }
+      .call-top { padding:10px 12px; font-size:12px; }
+      .intro p { font-size:15px; }
+      .details { padding:24px 20px; }
+      .actions { flex-direction:column; }
+      .button { width:100%; }
+      .footer-inner { align-items:flex-start; flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Confirm the listed phone number with the business owner before publishing. -->
+  <div class="topline"></div>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Security Mini Storage">
+        <span class="mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+            <path d="M3 11 13 3l10 8v12H3V11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M8 23v-9h10v9M8 10h10" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">SECURITY MINI STORAGE</span>
+          <span class="brand-sub">YUBA CITY, CALIFORNIA</span>
+        </span>
+      </a>
+      <a class="call-top" href="tel:+15306745707">Call (530) 674-5707 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>Storage &amp; Parking in Yuba City</h1>
+      <p>Make room for what matters. Contact Security Mini Storage for information about available storage units and parking.</p>
+      <div class="services">
+        <span class="service">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21V5l9-3 9 3v19M3 9h18M8 9v12m8-12v12" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          Storage units
+        </span>
+        <span class="service">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 16h18l-2-7H5l-2 7ZM5 16v3m14-3v3M7 9l1-4h8l1 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Parking
+        </span>
+      </div>
+    </section>
+
+    <section class="location-card" aria-label="Contact and location">
+      <div class="details">
+        <div class="eyebrow">Find us</div>
+        <h2>Visit Security Mini Storage</h2>
+        <div class="detail-row">
+          <span class="detail-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+          </span>
+          <div>
+            <div class="detail-label">Address</div>
+            <div class="detail-value">1687 Poole Blvd<br>Yuba City, CA 95993</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <span class="detail-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 16.4v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 1.1 3.7 2 2 0 0 1 3.1 1.5h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7 9.4a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </span>
+          <div>
+            <div class="detail-label">Phone</div>
+            <div class="detail-value"><a href="tel:+15306745707">(530) 674-5707</a></div>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="tel:+15306745707">Call now ↗</a>
+          <a class="button outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=1687+Poole+Blvd%2C+Yuba+City%2C+CA+95993" target="_blank" rel="noopener">Directions ↗</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe
+          title="Map showing Security Mini Storage at 1687 Poole Blvd, Yuba City, California"
+          src="https://www.google.com/maps?q=1687%20Poole%20Blvd%2C%20Yuba%20City%2C%20CA%2095993&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div><strong>SECURITY MINI STORAGE</strong> · Yuba City, California</div>
+      <div>© <span id="year">2026</span> Security Mini Storage</div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
